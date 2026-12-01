@@ -1,0 +1,22 @@
+{
+  "name": "pi-config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal Pi config: Claude Code-style guardrails, persistent memory and session search.",
+  "keywords": [
+    "pi-package"
+  ],
+  "pi": {
+    "extensions": [
+      "./extensions/guardrails/index.ts",
+      "./extensions/memory/index.ts",
+      "./extensions/session-search/index.ts",
+      "./extensions/notify/index.ts"
+    ]
+  },
+  "scripts": {
+    "test": "node --test extensions/**/*.test.ts",
+    "typecheck": "./scripts/typecheck.sh"
+  }
+}
